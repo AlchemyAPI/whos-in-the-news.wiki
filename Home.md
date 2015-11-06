@@ -10,4 +10,5 @@ Install the flask module.
 
 Add your Alchemy Data api key to [newsApp.py](https://github.com/AlchemyAPI/whos-in-the-news/blob/master/newsApp.py).
 
-```API_KEY=YOUR_API_KEY```
+``` API_KEY=YOUR_API_KEY ```
+
